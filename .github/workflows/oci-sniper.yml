@@ -1,6 +1,6 @@
 name: OCI A1 Sniper
 
-# Safe for public repos: run it man
+# Safe for public repos: how do i run fuck it
 #  - every account-specific value is a SECRET (secrets are masked in logs, vars are not)
 #  - no pull_request trigger, so forks can never get the secrets
 #  - the script redacts OCIDs / IPs / emails from everything it prints
@@ -13,7 +13,7 @@ on:
 
 permissions:
   contents: read
-  actions: write # lets the job disable this workflow after success
+  actions: write # lets the job disable this workflow after success 
 
 concurrency:
   group: oci-sniper
