@@ -154,6 +154,7 @@ Subscribe for more tutorials on cloud computing, AI development tools, automatio
 **YouTube:** https://www.youtube.com/@ghostdevexplains
 **Website:** https://www.ghostdevexplains.com
 ---
+apple
 
 ## Disclaimer
 This project only uses Oracle's official API. You are responsible for complying with the Oracle
