@@ -3,7 +3,7 @@ OCI Always Free A1 "sniper".
 
 Keeps trying to launch a VM.Standard.A1.Flex instance until Oracle has capacity,
 then emails you the details. Designed to run from GitHub Actions on a cron, but
-works the same on any Linux box.
+works the same on any Linux box maybe.
 
 SAFE FOR PUBLIC REPOS: GitHub Actions logs of a public repo are public, so this
 script never prints OCIDs, IPs, emails or names of your resources. Everything
